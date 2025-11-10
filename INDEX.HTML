@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="overskrift2">
+        <h1 id="hovedOverskrift">Pizza Mester</h1>
+        <h3>Lag og selg pizza for å bli rik</h3>
+      </div>
+    </header>
+
+    <main>
+      <div class="boks">
+        <ul>
+          <li>Penger: <span id="Verdi">10</span></li>
+          <li>Pizzaer: <span id="AntallPizzaer">0</span></li>
+          <li>Ovn-hastighet: <span id="OvnNivaa">0</span></li>
+          <li>Ingredienser-nivå: <span id="IngredienserNivaa">0</span></li>
+        </ul>
+      </div>
+
+      <div class="boks2">
+        <ul>
+          <li><button onclick="LagPizza()">Lag Pizza (10)</button></li>
+          <li><button onclick="KjopBedreOvn()">Kjøp Bedre Ovn (50)</button></li>
+          <li>
+            <button onclick="BedreIngredienser()">
+              Kjøp Bedre Ingredienser (30)
+            </button>
+          </li>
+          <li><button onclick="VaskKjokken()">Vask Kjøkkenet</button></li>
+        </ul>
+      </div>
+      <div class="boks3">
+        <p>Solgt: <span id="solgt">0</span></p>
+      </div>
+    </main>
+
+    <footer>
+      <div class="boks4">
+        <div class="overskrift">
+          <h2>SKITTENHETSKALA</h2>
+          <progress id="skala" value="0" max="10"></progress>
+          <p>Skittenhet: <span id="skittenhetVerdi">0</span>/10</p>
+        </div>
+      </div>
+
+      <h2>
+        <button onclick="SelgePizza()">TRYKK FOR Å SELGE (15 pr pizza)</button>
+      </h2>
+    </footer>
+
+    <script src="JAVASCRIPT.js"></script>
+    <head> </head>
+  </body>
+</html>
